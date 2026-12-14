@@ -1,0 +1,26 @@
+/* Vendor module styles */
+
+.app-desk { height: 100%; overflow-y: auto; background: var(--paper); }
+.desk-top { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 24px; padding: 12px 28px; background: var(--card); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.desk-top__brand { display: flex; align-items: baseline; gap: 10px; }
+.desk-top__role { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); border-left: 1px solid var(--line); padding-left: 10px; }
+.desk-nav { display: flex; gap: 4px; flex: 1; }
+.desk-nav button { position: relative; padding: 8px 14px; font-weight: 600; color: var(--ink-2); border-radius: var(--radius); display: inline-flex; align-items: center; gap: 8px; }
+.desk-nav button:hover { background: var(--paper-2); }
+.desk-nav button.is-active { color: var(--chilli); background: var(--chilli-l); }
+.desk-top__end { display: flex; align-items: center; gap: 12px; }
+.desk-top__user { font-weight: 600; color: var(--ink-2); }
+.desk-main { max-width: 1180px; margin: 0 auto; padding: 24px 28px 60px; display: flex; flex-direction: column; gap: 18px; }
+
+.ordercard { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+.ordercard header, .ordercard footer, .dispatch header { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.ordercard__note { padding: 8px 10px; background: var(--turmeric-l); border-radius: 6px; font-size: 14px; }
+.dispatch { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+.stat-card__n { font-family: var(--font-head); font-size: 40px; font-weight: 600; line-height: 1.1; }
+.form-card { margin-bottom: 14px; display: flex; flex-direction: column; gap: 12px; }
+
+@media (max-width: 860px) {
+  .desk-top { padding: 10px 16px; gap: 12px; }
+  .desk-main { padding: 16px 14px 50px; }
+  .grid--two, .grid--queue, .grid--split { grid-template-columns: 1fr; }
+}

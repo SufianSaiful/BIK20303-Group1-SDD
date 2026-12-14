@@ -1,0 +1,33 @@
+/* Rider module styles */
+
+.status-toggle { display: flex; align-items: center; gap: 10px; }
+.status-toggle span { font-size: 12px; font-weight: 800; letter-spacing: .08em; color: var(--ink-3); }
+.status-toggle span.is-online { color: var(--leaf); }
+.taskcard { display: flex; flex-direction: column; gap: 10px; border-left: 4px solid var(--chilli); }
+.taskcard header { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.scan { display: flex; flex-direction: column; gap: 12px; }
+.viewfinder { position: relative; height: 150px; display: grid; place-items: center; background: #2b241e; border-radius: var(--radius); color: #d8cfc0; font-size: 13.5px; }
+.viewfinder span { position: absolute; width: 22px; height: 22px; border: 3px solid var(--turmeric); }
+.viewfinder span:nth-child(1) { top: 14px; left: 14px; border-right: 0; border-bottom: 0; }
+.viewfinder span:nth-child(2) { top: 14px; right: 14px; border-left: 0; border-bottom: 0; }
+.viewfinder span:nth-child(3) { bottom: 14px; left: 14px; border-right: 0; border-top: 0; }
+.viewfinder span:nth-child(4) { bottom: 14px; right: 14px; border-left: 0; border-top: 0; }
+
+/* Route map */
+.card--map { padding: 0; overflow: hidden; }
+.map { display: block; width: 100%; height: auto; }
+.map__bg { fill: #efe7d6; }
+.map__grid { stroke: #e2d8c3; stroke-width: 1; }
+.map__alt { fill: none; stroke: #b9ad97; stroke-width: 3; stroke-dasharray: 5 6; }
+.map__road { fill: none; stroke: #fffdf8; stroke-width: 12; stroke-linecap: round; }
+.map__core { fill: none; stroke: #d8ccb5; stroke-width: 7; stroke-linecap: round; }
+.map__done { fill: none; stroke: var(--chilli); stroke-width: 5; stroke-linecap: round; }
+.map__from { fill: var(--ink); }
+.map__to { fill: var(--leaf); }
+.map__label { font-size: 11px; font-weight: 700; fill: var(--ink-2); font-family: var(--font-body); }
+.map__jam { fill: rgba(179, 50, 30, .25); stroke: var(--chilli); stroke-width: 1.5; }
+.map__tag { font-size: 10.5px; font-weight: 700; fill: var(--chilli-d); font-family: var(--font-body); }
+.map__rider { fill: var(--chilli); stroke: #fff; stroke-width: 2; }
+.map__rider-halo { fill: rgba(179, 50, 30, .22); }
+.mapinfo { display: flex; justify-content: space-between; gap: 12px; padding: 12px 14px; border-top: 1px solid var(--line); }
+.mapinfo b { display: block; }
